@@ -1,5 +1,3 @@
-## Change Log
-
 ##### 0.0.4
 - **FIXED** Configuration files now actually work and mean something!
 - **BUG** The way the configuration works is a little bit hacky and I'd like to change it.
